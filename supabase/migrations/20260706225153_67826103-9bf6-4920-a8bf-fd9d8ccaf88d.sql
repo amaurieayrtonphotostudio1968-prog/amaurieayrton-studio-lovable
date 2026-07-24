@@ -1,0 +1,1 @@
+ALTER TABLE public.media_items ADD COLUMN IF NOT EXISTS watermarked_path text; ALTER TABLE public.media_items ADD COLUMN IF NOT EXISTS watermarked_at timestamptz;

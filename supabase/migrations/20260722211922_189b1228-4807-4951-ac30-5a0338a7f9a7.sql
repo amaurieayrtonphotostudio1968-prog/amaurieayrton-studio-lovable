@@ -1,0 +1,1 @@
+ALTER TABLE public.media_items ADD COLUMN IF NOT EXISTS row_break boolean NOT NULL DEFAULT false;

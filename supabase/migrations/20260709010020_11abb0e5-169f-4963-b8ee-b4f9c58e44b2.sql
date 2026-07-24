@@ -1,0 +1,1 @@
+UPDATE public.media_items SET source_key = NULL WHERE source_key IN ('static:studio-interior','static:studio-rental');
